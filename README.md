@@ -119,3 +119,4 @@ Appointment dates, degrees, awards and private contact information are not inven
 A portable Git history bundle (`Michaelportfolio-v2.3.1.bundle`) is provided alongside the source ZIP. It can be cloned locally and pushed to the configured GitHub remote; see `GITHUB-PUBLISH.md`. The publishing environment used to prepare this release could not resolve `github.com`, so the remote push remains to be completed from a network-connected machine.
 # Michaelportfolio
 # michaelportf
+# michaelportf
