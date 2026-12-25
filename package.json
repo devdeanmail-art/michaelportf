@@ -1,0 +1,17 @@
+{
+  "name": "michael-kitivi-global-portfolio",
+  "version": "2.3.1",
+  "private": true,
+  "description": "An immersive, responsive, photographic executive portfolio for Michael Mulinge Kitivi.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && node server.mjs",
+    "preview": "node server.mjs",
+    "check": "node scripts/check.mjs",
+    "photos:download": "node scripts/download-source-photos.mjs"
+  }
+}
